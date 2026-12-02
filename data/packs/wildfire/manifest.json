@@ -1,0 +1,77 @@
+{
+ "id": "wildfire",
+ "title": "Wildfire + population exposure",
+ "region_bbox": [
+  -123.25,
+  38.95,
+  -121.25,
+  40.55
+ ],
+ "built_at": "2026-10-20T01:00:34.228351+00:00",
+ "notes": "FIRMS thermal detections (cached 24h snapshot) with 2020 tract population, CDC SVI and CMS hospitals.",
+ "files": [
+  {
+   "path": "firms_snapshot.geojson",
+   "source_id": "firms_viirs",
+   "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_USA_contiguous_and_Hawaii_24h.csv",
+   "license": "NASA open data (cite FIRMS)",
+   "attribution": "NASA FIRMS / LANCE (VIIRS 375 m)",
+   "retrieved_at": "2026-10-20T01:00:14.935619+00:00",
+   "as_of": "2026-10-20T01:00:14.935619+00:00",
+   "state": "cached",
+   "record_count": 75,
+   "bytes": 39353,
+   "sha256": "f364dc1a00dd8994187fc8dae3bada4d328a62885ff23a17ea696fcbd3a7c51b",
+   "note": "thermal anomalies, not fire perimeters"
+  },
+  {
+   "path": "wf_tracts.geojson",
+   "source_id": "census_tigerweb_2020+cdc_svi_2022",
+   "source_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/0/query",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "U.S. Census Bureau (2020 Census); CDC/ATSDR SVI 2022",
+   "retrieved_at": "2026-10-20T01:00:34.261521+00:00",
+   "as_of": "2020-04-01 (counts); SVI ACS 2018-2022",
+   "state": "historical",
+   "record_count": 190,
+   "bytes": 5920521,
+   "sha256": "10d3d2f33b04ce4bc2dd5cb73b862e19f4dc29615f3ba0691dac3cb20d1784ba",
+   "note": "POP100 = 2020 decennial count; svi_* = ACS 2018-2022 5-year derived (MOE in source file); density uses land area"
+  },
+  {
+   "path": "wf_hospitals.geojson",
+   "source_id": "cms_hospitals",
+   "source_url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+   "license": "CMS open data (public)",
+   "attribution": "CMS Hospital General Information; Census Geocoder",
+   "retrieved_at": "2026-10-20T01:00:47.495232+00:00",
+   "as_of": "CMS provider-data current at retrieval",
+   "state": "historical",
+   "record_count": 10,
+   "bytes": 6377,
+   "sha256": "ef4215651b919dfcf9666f1031f3e80fe06e8625936c3d44e5a1e7de15c09fa4",
+   "note": "377 CMS rows in state(s) ['06']; 336 geocoded; 10 inside region"
+  },
+  {
+   "path": "wf_airports.geojson",
+   "source_id": "ourairports",
+   "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+   "license": "Public Domain",
+   "attribution": "OurAirports",
+   "retrieved_at": "2026-10-20T01:00:47.653777+00:00",
+   "as_of": "current at retrieval",
+   "state": "historical",
+   "record_count": 5,
+   "bytes": 2475,
+   "sha256": "26146a6a961bccde9b9f34afa4a31b2bef3bfbb00fca4b51f86e4fa438ec265d",
+   "note": ""
+  }
+ ],
+ "context": {
+  "tracts": 190,
+  "svi_joined": 190,
+  "hospitals": 10,
+  "hospitals_geocode_rate": 0.891,
+  "airports": 5
+ }
+}

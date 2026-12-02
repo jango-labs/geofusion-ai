@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage title="Weather & Hazards" intro="NWS alert polygons, USGS earthquakes, NDBC buoys, NASA FIRMS thermal detections and NHC tropical cyclones — each fetched on demand for the current map view, labelled with its freshness, and kept distinct: observations vs forecast products, thermal anomalies vs fire perimeters."
+  keys={["wildfire_exposure", "quake_infrastructure"]} live={["alerts", "earthquakes", "fires", "buoys", "storms", "storm_forecast", "aircraft"]} bbox={[-125, 31, -113, 43]} notes={["Zoom the map to load area-capped layers. If a provider is down the layer says so; a blank map never means nothing happened."]} />; }

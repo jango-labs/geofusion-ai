@@ -1,0 +1,23 @@
+{
+ "id": "cv",
+ "title": "Computer-vision sample images",
+ "region_bbox": null,
+ "built_at": "2026-10-20T02:26:25.600533+00:00",
+ "notes": "Public-domain sample imagery for local object detection. Generic COCO detectors transfer poorly to overhead imagery \u2014 see MODEL_INVENTORY.md.",
+ "files": [
+  {
+   "path": "images.json",
+   "source_id": "wikimedia_commons",
+   "source_url": "https://commons.wikimedia.org/",
+   "license": "Public domain / CC0 per file",
+   "attribution": "see per-file authors",
+   "retrieved_at": "2026-10-20T02:26:30.757998+00:00",
+   "as_of": "n/a",
+   "state": "historical",
+   "record_count": 6,
+   "bytes": 3209,
+   "sha256": "44c7c212b67678dc31f1342ce64883bbc3bf4f34988f87d3bc7e11beae1c03cd",
+   "note": ""
+  }
+ ]
+}

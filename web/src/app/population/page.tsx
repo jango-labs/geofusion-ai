@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage domain="population" title="Population" intro="2020 decennial census tract counts with CDC Social Vulnerability Index (ACS 2018–2022). Density uses land area. Decennial counts and ACS estimates are kept distinct, and ACS values carry margins of error."
+  keys={["population_insights"]} notes={["Finest geography used: census tract. Block-group and block detail are not loaded.", "The Census Data API now requires a free key; decennial counts come from TIGERweb and SVI from CDC, both keyless."]} />; }

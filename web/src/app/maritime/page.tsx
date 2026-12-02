@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage title="Maritime" intro="Vessels, buoys and marine warnings around Chesapeake Bay and Hampton Roads. Live AIS needs a free AISStream key (not configured), so the maritime scenario replays a genuine archived day: NOAA/BOEM MarineCadastre AIS + NWS Special Marine Warnings + NDBC buoy observations."
+  keys={["maritime_weather"]} live={["ais", "buoys", "alerts"]} bbox={[-77.2, 36.4, -75.3, 38.2]} notes={["AIS is self-reported and incomplete; absence of a vessel is not evidence it was absent.", "Live buoy observations below are measurements at the station time shown; historical AIS is labelled Historical wherever it appears."]} />; }

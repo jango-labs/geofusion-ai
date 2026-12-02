@@ -1,0 +1,1 @@
+{"county_presidential":"unavailable","house":"unavailable","reason":"MEDSL files require a Harvard Dataverse guestbook response (personal details) before download; not automated. See DATA_SOURCES.md \u2192 'Manual downloads'.","manual_files":{"county_presidential":"https://doi.org/10.7910/DVN/VOQCHQ","house":"https://doi.org/10.7910/DVN/IG0UN2","drop_into":"data/inbox/"}}

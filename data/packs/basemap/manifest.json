@@ -1,0 +1,51 @@
+{
+ "id": "basemap",
+ "title": "Offline basemap (Natural Earth land + Census states/counties)",
+ "region_bbox": null,
+ "built_at": "2026-10-20T00:54:11.349277+00:00",
+ "notes": "Public-domain vector basemap; no tiles are downloaded or redistributed.",
+ "files": [
+  {
+   "path": "land.geojson",
+   "source_id": "naturalearth_land_50m",
+   "source_url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+   "license": "Public Domain (Natural Earth)",
+   "attribution": "Made with Natural Earth",
+   "retrieved_at": "2026-10-20T00:54:11.349283+00:00",
+   "as_of": "v5",
+   "state": "historical",
+   "record_count": 1420,
+   "bytes": 918295,
+   "sha256": "f57b0c1d245d372367fdc2e60b358f8f188223a714dd40dde99bff4a8ccf7e3f",
+   "note": ""
+  },
+  {
+   "path": "states.geojson",
+   "source_id": "census_cb_state_2022",
+   "source_url": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "U.S. Census Bureau cartographic boundary files 2022 (1:20m)",
+   "retrieved_at": "2026-10-20T00:54:11.349283+00:00",
+   "as_of": "2022",
+   "state": "historical",
+   "record_count": 52,
+   "bytes": 169865,
+   "sha256": "fe861d6ef7b9717b8e0f0e9f4d34061bb9d09066169da453895a35596df8401b",
+   "note": ""
+  },
+  {
+   "path": "counties.geojson",
+   "source_id": "census_cb_county_2022",
+   "source_url": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "U.S. Census Bureau cartographic boundary files 2022 (1:20m)",
+   "retrieved_at": "2026-10-20T00:54:11.349283+00:00",
+   "as_of": "2022",
+   "state": "historical",
+   "record_count": 3222,
+   "bytes": 1339778,
+   "sha256": "86121a1a4182b0d599371357898e679c9230aa0b914ceb17d68475e5ce0f9059",
+   "note": ""
+  }
+ ]
+}

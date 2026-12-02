@@ -1,0 +1,1570 @@
+{
+ "p2_visdrone_cpu": {
+  "candidate": "p2_visdrone",
+  "device": "cpu",
+  "conf": 0.3,
+  "correct": 0,
+  "false_pos": 0,
+  "missed": 59,
+  "precision": 0,
+  "recall": 0.0,
+  "median_ms": 199.8,
+  "max_ms": 223.0,
+  "rss_mb": 1135,
+  "rss_delta_mb": 1091,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 223.0
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 199.3
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 200.2
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 201.6
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 2
+    },
+    "ms": 199.1
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 201.3
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 197.1
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 19
+    },
+    "ms": 197.6
+   }
+  }
+ },
+ "p2_visdrone_mps": {
+  "candidate": "p2_visdrone",
+  "device": "mps",
+  "conf": 0.3,
+  "correct": 0,
+  "false_pos": 0,
+  "missed": 59,
+  "precision": 0,
+  "recall": 0.0,
+  "median_ms": 49.8,
+  "max_ms": 63.1,
+  "rss_mb": 843,
+  "rss_delta_mb": 799,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 63.1
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 50.0
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 49.0
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 49.5
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 2
+    },
+    "ms": 54.7
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 49.2
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 49.4
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 19
+    },
+    "ms": 53.2
+   }
+  }
+ },
+ "rtdetr_n_obb_cpu": {
+  "candidate": "rtdetr_n_obb",
+  "device": "cpu",
+  "conf": 0.3,
+  "correct": 24,
+  "false_pos": 82,
+  "missed": 35,
+  "precision": 0.226,
+  "recall": 0.407,
+  "median_ms": 126.0,
+  "max_ms": 129.8,
+  "rss_mb": 896,
+  "rss_delta_mb": 852,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 11,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 129.8
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 126.1
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 125.1
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 3,
+     "vehicle": 0
+    },
+    "ms": 125.1
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 1,
+     "vehicle": 0
+    },
+    "ms": 127.2
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 11,
+     "vehicle": 0
+    },
+    "ms": 124.4
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 44,
+     "vehicle": 0
+    },
+    "ms": 126.2
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 44,
+     "vehicle": 39
+    },
+    "ms": 125.9
+   }
+  }
+ },
+ "rtdetr_n_obb_mps": {
+  "candidate": "rtdetr_n_obb",
+  "device": "mps",
+  "conf": 0.3,
+  "correct": 24,
+  "false_pos": 82,
+  "missed": 35,
+  "precision": 0.226,
+  "recall": 0.407,
+  "median_ms": 42.0,
+  "max_ms": 53.3,
+  "rss_mb": 651,
+  "rss_delta_mb": 607,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 11,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 53.3
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 44.6
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 41.8
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 3,
+     "vehicle": 0
+    },
+    "ms": 41.8
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 1,
+     "vehicle": 0
+    },
+    "ms": 43.0
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 11,
+     "vehicle": 0
+    },
+    "ms": 40.3
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 44,
+     "vehicle": 0
+    },
+    "ms": 42.2
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 44,
+     "vehicle": 39
+    },
+    "ms": 41.4
+   }
+  }
+ },
+ "rtdetr_s_obb_c0.20": {
+  "candidate": "rtdetr_s_obb",
+  "device": "cpu",
+  "conf": 0.2,
+  "correct": 38,
+  "false_pos": 36,
+  "missed": 21,
+  "precision": 0.514,
+  "recall": 0.644,
+  "median_ms": 182.8,
+  "max_ms": 184.6,
+  "rss_mb": 1061,
+  "rss_delta_mb": 1017,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 9,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 183.5
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 182.6
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 181.1
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 13,
+     "vehicle": 0
+    },
+    "ms": 183.0
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 16,
+     "vehicle": 1
+    },
+    "ms": 184.6
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 181.8
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 9,
+     "ship": 9,
+     "vehicle": 0
+    },
+    "ms": 181.8
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 18,
+     "vehicle": 0
+    },
+    "ms": 183.4
+   }
+  }
+ },
+ "rtdetr_s_obb_c0.50": {
+  "candidate": "rtdetr_s_obb",
+  "device": "cpu",
+  "conf": 0.5,
+  "correct": 7,
+  "false_pos": 0,
+  "missed": 52,
+  "precision": 1.0,
+  "recall": 0.119,
+  "median_ms": 182.7,
+  "max_ms": 186.2,
+  "rss_mb": 1061,
+  "rss_delta_mb": 1017,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 184.9
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 182.9
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 180.6
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 186.2
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 183.6
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 181.1
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 181.7
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 4,
+     "vehicle": 0
+    },
+    "ms": 182.5
+   }
+  }
+ },
+ "rtdetr_s_obb_cpu": {
+  "candidate": "rtdetr_s_obb",
+  "device": "cpu",
+  "conf": 0.3,
+  "correct": 32,
+  "false_pos": 12,
+  "missed": 27,
+  "precision": 0.727,
+  "recall": 0.542,
+  "median_ms": 183.4,
+  "max_ms": 189.7,
+  "rss_mb": 1062,
+  "rss_delta_mb": 1017,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 8,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 189.7
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 183.9
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 181.9
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 7,
+     "vehicle": 0
+    },
+    "ms": 182.8
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 7,
+     "vehicle": 0
+    },
+    "ms": 183.1
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 1,
+     "vehicle": 0
+    },
+    "ms": 183.3
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 4,
+     "ship": 6,
+     "vehicle": 0
+    },
+    "ms": 186.2
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 12,
+     "vehicle": 0
+    },
+    "ms": 183.4
+   }
+  }
+ },
+ "rtdetr_s_obb_mps": {
+  "candidate": "rtdetr_s_obb",
+  "device": "mps",
+  "conf": 0.3,
+  "correct": 32,
+  "false_pos": 12,
+  "missed": 27,
+  "precision": 0.727,
+  "recall": 0.542,
+  "median_ms": 62.8,
+  "max_ms": 78.1,
+  "rss_mb": 731,
+  "rss_delta_mb": 687,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 8,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 78.1
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 69.0
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 60.0
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 7,
+     "vehicle": 0
+    },
+    "ms": 61.9
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 7,
+     "vehicle": 0
+    },
+    "ms": 65.0
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 1,
+     "vehicle": 0
+    },
+    "ms": 62.0
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 4,
+     "ship": 6,
+     "vehicle": 0
+    },
+    "ms": 62.7
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 12,
+     "vehicle": 0
+    },
+    "ms": 62.8
+   }
+  }
+ },
+ "yolox": {
+  "candidate": "yolox",
+  "device": "cpu",
+  "conf": 0.3,
+  "correct": 24,
+  "false_pos": 1,
+  "missed": 35,
+  "precision": 0.96,
+  "recall": 0.407,
+  "median_ms": 48.8,
+  "max_ms": 52.1,
+  "rss_mb": 411,
+  "rss_delta_mb": 367,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 52.1
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 48.8
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 4,
+     "vehicle": 0
+    },
+    "ms": 46.9
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 9,
+     "vehicle": 0
+    },
+    "ms": 48.0
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 5,
+     "vehicle": 0
+    },
+    "ms": 48.9
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 46.7
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 49.3
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 6,
+     "vehicle": 0
+    },
+    "ms": 48.8
+   }
+  }
+ },
+ "yolox_c0.20": {
+  "candidate": "yolox",
+  "device": "cpu",
+  "conf": 0.2,
+  "correct": 33,
+  "false_pos": 5,
+  "missed": 26,
+  "precision": 0.868,
+  "recall": 0.559,
+  "median_ms": 48.8,
+  "max_ms": 50.8,
+  "rss_mb": 411,
+  "rss_delta_mb": 368,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 50.6
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 50.8
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 7,
+     "vehicle": 0
+    },
+    "ms": 47.5
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 13,
+     "vehicle": 0
+    },
+    "ms": 48.5
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 11,
+     "vehicle": 0
+    },
+    "ms": 49.2
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 4,
+     "vehicle": 0
+    },
+    "ms": 47.2
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 1
+    },
+    "ms": 48.8
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 6,
+     "vehicle": 0
+    },
+    "ms": 48.7
+   }
+  }
+ },
+ "yolox_c0.50": {
+  "candidate": "yolox",
+  "device": "cpu",
+  "conf": 0.5,
+  "correct": 11,
+  "false_pos": 0,
+  "missed": 48,
+  "precision": 1.0,
+  "recall": 0.186,
+  "median_ms": 49.7,
+  "max_ms": 56.0,
+  "rss_mb": 412,
+  "rss_delta_mb": 368,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 50.0
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 48.9
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 47.0
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 3,
+     "vehicle": 0
+    },
+    "ms": 48.4
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 3,
+     "vehicle": 0
+    },
+    "ms": 49.5
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 53.3
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 56.0
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 2,
+     "vehicle": 0
+    },
+    "ms": 51.9
+   }
+  }
+ },
+ "yolox_tiled": {
+  "candidate": "yolox_tiled",
+  "device": "cpu",
+  "conf": 0.3,
+  "correct": 45,
+  "false_pos": 39,
+  "missed": 14,
+  "precision": 0.536,
+  "recall": 0.763,
+  "median_ms": 519.9,
+  "max_ms": 522.2,
+  "rss_mb": 392,
+  "rss_delta_mb": 348,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 520.3
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 522.1
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 10,
+     "vehicle": 0
+    },
+    "ms": 347.5
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 23,
+     "vehicle": 2
+    },
+    "ms": 519.5
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 20,
+     "vehicle": 2
+    },
+    "ms": 520.2
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 10,
+     "vehicle": 0
+    },
+    "ms": 516.8
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 5,
+     "vehicle": 13
+    },
+    "ms": 517.7
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 19,
+     "vehicle": 16
+    },
+    "ms": 522.2
+   }
+  }
+ },
+ "yolox_tiled_c0.20": {
+  "candidate": "yolox_tiled",
+  "device": "cpu",
+  "conf": 0.2,
+  "correct": 48,
+  "false_pos": 65,
+  "missed": 11,
+  "precision": 0.425,
+  "recall": 0.814,
+  "median_ms": 522.5,
+  "max_ms": 525.6,
+  "rss_mb": 377,
+  "rss_delta_mb": 333,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 1,
+     "vehicle": 1
+    },
+    "ms": 522.6
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 521.1
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 13,
+     "vehicle": 2
+    },
+    "ms": 351.5
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 37,
+     "vehicle": 12
+    },
+    "ms": 522.6
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 3,
+     "ship": 24,
+     "vehicle": 13
+    },
+    "ms": 525.6
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 18,
+     "vehicle": 2
+    },
+    "ms": 522.0
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 6,
+     "vehicle": 38
+    },
+    "ms": 525.4
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 1,
+     "ship": 24,
+     "vehicle": 43
+    },
+    "ms": 522.3
+   }
+  }
+ },
+ "yolox_tiled_c0.50": {
+  "candidate": "yolox_tiled",
+  "device": "cpu",
+  "conf": 0.5,
+  "correct": 36,
+  "false_pos": 4,
+  "missed": 23,
+  "precision": 0.9,
+  "recall": 0.61,
+  "median_ms": 521.3,
+  "max_ms": 528.2,
+  "rss_mb": 381,
+  "rss_delta_mb": 338,
+  "images": {
+   "428_GX_K_129176_28464968842_jpg.jpg": {
+    "gt": {
+     "aircraft": 5,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 2,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 521.8
+   },
+   "Berberaairport1_jpeg.jpg": {
+    "gt": {
+     "aircraft": 4,
+     "ship": 0
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 0
+    },
+    "ms": 517.8
+   },
+   "9_Flattops_at_Norfolk_naval_base_Decembe.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 17
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 3,
+     "vehicle": 0
+    },
+    "ms": 345.8
+   },
+   "Aerial_view_of_Naval_Base_Subic_Bay_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 8
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 11,
+     "vehicle": 0
+    },
+    "ms": 520.8
+   },
+   "Aerial_view_of_U_S_Naval_Base_Yokosuka_2.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 13,
+     "vehicle": 1
+    },
+    "ms": 523.0
+   },
+   "Petersburg_Alaska_from_the_air_NOAA_jpg.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": "dense"
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 4,
+     "vehicle": 0
+    },
+    "ms": 520.3
+   },
+   "alaskan_way.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 1
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 0,
+     "vehicle": 5
+    },
+    "ms": 523.7
+   },
+   "port_hueneme.jpg": {
+    "gt": {
+     "aircraft": 0,
+     "ship": 12
+    },
+    "got": {
+     "aircraft": 0,
+     "ship": 11,
+     "vehicle": 5
+    },
+    "ms": 528.2
+   }
+  }
+ }
+}

@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage title="Aviation" intro="Aircraft positions from volunteer ADS-B receivers (adsb.lol, with OpenSky as an anonymous fallback), correlated with National Weather Service warning polygons. Positions are last-reported, never interpolated, and trails are drawn only from observations this app actually retained."
+  keys={["aviation_weather"]} live={["aircraft", "alerts"]} bbox={[-78.5, 35.5, -74.5, 38.8]} notes={["airplanes.live is supported by the adapter design but returns HTTP 403 until the operator registers by email — see Sources / Health.", "Squawk codes are not displayed; no mission or intent is inferred."]} />; }

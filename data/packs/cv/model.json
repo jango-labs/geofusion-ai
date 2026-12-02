@@ -1,0 +1,9 @@
+{
+ "file": "data/models/yolox_s.onnx",
+ "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+ "bytes": 35858002,
+ "source": "https://github.com/Megvii-BaseDetection/YOLOX/releases/tag/0.1.1rc0",
+ "code_license": "Apache-2.0",
+ "weights_note": "trained on COCO 2017 (annotations CC BY 4.0); 80 classes",
+ "input": "640x640 BGR float32 0-255"
+}

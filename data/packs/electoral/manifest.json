@@ -1,0 +1,84 @@
+{
+  "id": "electoral",
+  "title": "Electoral geography: Virginia counties, congressional districts, voting districts",
+  "region_bbox": [
+    -77.25,
+    36.5,
+    -75.6,
+    37.75
+  ],
+  "built_at": "2026-10-20T01:08:26.773397+00:00",
+  "notes": "Aggregate public results only (MEDSL, CC0). No voter-level data. VTD precinct results are intentionally absent \u2014 see notes.",
+  "files": [
+    {
+      "path": "va_counties.geojson",
+      "source_id": "census_cb_county_2022",
+      "source_url": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+      "license": "US Government work \u2014 public domain",
+      "attribution": "U.S. Census Bureau cartographic boundary 2022 (1:5m)",
+      "retrieved_at": "2026-10-20T01:08:26.773405+00:00",
+      "as_of": "2022",
+      "state": "historical",
+      "record_count": 133,
+      "bytes": 168483,
+      "sha256": "4074f8e88b6913326cdd752ed90e5ef4763ac3fdfe80ea54f24ee6a192d6fcc3",
+      "note": ""
+    },
+    {
+      "path": "va_cd118.geojson",
+      "source_id": "census_cb_cd118_2022",
+      "source_url": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+      "license": "US Government work \u2014 public domain",
+      "attribution": "U.S. Census Bureau cartographic boundary 2022, 118th Congress",
+      "retrieved_at": "2026-10-20T01:08:26.773405+00:00",
+      "as_of": "118th Congress (elected Nov 2022)",
+      "state": "historical",
+      "record_count": 11,
+      "bytes": 75709,
+      "sha256": "29246227efb197ba7ce53c8417e1e4b8fc91ccd25cd322b40e18e21703508646",
+      "note": "Virginia was redistricted in Dec 2021; these lines were used for the 2022 and 2024 elections. 2020 and earlier general elections used the 2011 plan."
+    },
+    {
+      "path": "hr_vtd20.geojson",
+      "source_id": "census_tiger2020pl_vtd+pl9471",
+      "source_url": "https://www.census.gov/programs-surveys/decennial-census/about/rdo.html",
+      "license": "US Government work \u2014 public domain",
+      "attribution": "U.S. Census Bureau 2020 VTDs + P.L. 94-171",
+      "retrieved_at": "2026-10-20T01:08:26.773405+00:00",
+      "as_of": "2020 Census",
+      "state": "historical",
+      "record_count": 510,
+      "bytes": 745837,
+      "sha256": "1615de48082353dc71aaa04fcd5b73ca8d6b03d756610046b7bf93529762f229",
+      "note": "2020 Census voting districts are a Census Bureau geography derived from state-submitted precincts; they are not guaranteed to match current precincts. No precinct-level election results are included (no free, uniformly licensed Virginia precinct file was verified)."
+    },
+    {
+      "path": "results_status.json",
+      "source_id": "medsl",
+      "source_url": "https://electionlab.mit.edu/data",
+      "license": "CC0 1.0",
+      "attribution": "MEDSL",
+      "retrieved_at": "2026-10-20T01:08:26.773405+00:00",
+      "as_of": "2026-10-20T01:08:26.773405+00:00",
+      "state": "unavailable",
+      "record_count": null,
+      "bytes": 374,
+      "sha256": "8dbbdae8e711fa3b8beb8332da477bf2f7d77b191a19f97e365e99dad80903c3",
+      "note": ""
+    },
+    {
+      "path": "hr_vtd20_vap.json",
+      "source_id": "census_pl9471_p3",
+      "source_url": "https://www.census.gov/programs-surveys/decennial-census/about/rdo.html",
+      "license": "US Government work \u2014 public domain",
+      "attribution": "U.S. Census Bureau 2020 P.L. 94-171 Redistricting Data, table P3 (voting-age population)",
+      "retrieved_at": "2026-10-21T00:43:31.767761+00:00",
+      "as_of": "2020 Census",
+      "state": "historical",
+      "record_count": 510,
+      "bytes": 9729,
+      "sha256": "54f62b3b903dab168b379af03a3b789bb32378bac1fd224ed8ef486ddae07090",
+      "note": "Voting-age population = residents aged 18+, a Census count. It is NOT registered voters, turnout or any election result."
+    }
+  ]
+}

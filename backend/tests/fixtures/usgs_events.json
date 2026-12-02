@@ -1,0 +1,261 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1792459737000,
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2024-01-04&minmagnitude=4.5&orderby=time",
+  "title": "USGS Earthquakes",
+  "status": 200,
+  "api": "2.8.1",
+  "count": 92
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5,
+    "place": "Maug Islands region, Northern Mariana Islands",
+    "time": 1704316374145,
+    "updated": 1710020349040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1j9",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1j9&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 385,
+    "net": "us",
+    "code": "6000m1j9",
+    "ids": ",us6000m1j9,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 160,
+    "dmin": 4.676,
+    "rms": 0.52,
+    "gap": 36,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 5.0 - Maug Islands region, Northern Mariana Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.3765,
+     19.9265,
+     10
+    ]
+   },
+   "id": "us6000m1j9"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "Maug Islands region, Northern Mariana Islands",
+    "time": 1704313964642,
+    "updated": 1710020349040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1j0",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1j0&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 354,
+    "net": "us",
+    "code": "6000m1j0",
+    "ids": ",us6000m1j0,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 92,
+    "dmin": 7.749,
+    "rms": 0.8,
+    "gap": 35,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 4.8 - Maug Islands region, Northern Mariana Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.4694,
+     19.923,
+     10
+    ]
+   },
+   "id": "us6000m1j0"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "Reykjanes Ridge",
+    "time": 1704313275782,
+    "updated": 1710020348040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1iz",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1iz&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 340,
+    "net": "us",
+    "code": "6000m1iz",
+    "ids": ",us6000m1iz,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 99,
+    "dmin": 10.438,
+    "rms": 0.5,
+    "gap": 53,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.7 - Reykjanes Ridge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -34.0248,
+     56.3815,
+     10
+    ]
+   },
+   "id": "us6000m1iz"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "134 km SSW of Pagar Alam, Indonesia",
+    "time": 1704312674750,
+    "updated": 1710020348040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1iu",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1iu&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 312,
+    "net": "us",
+    "code": "6000m1iu",
+    "ids": ",us6000m1iu,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 46,
+    "dmin": 0.817,
+    "rms": 1.01,
+    "gap": 92,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.5 - 134 km SSW of Pagar Alam, Indonesia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.8473,
+     -5.1758,
+     50.003
+    ]
+   },
+   "id": "us6000m1iu"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.9,
+    "place": "South Sandwich Islands region",
+    "time": 1704311148555,
+    "updated": 1710020347040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1if",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1if&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 369,
+    "net": "us",
+    "code": "6000m1if",
+    "ids": ",us6000m1if,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 56,
+    "dmin": 5.24,
+    "rms": 0.7,
+    "gap": 45,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.9 - South Sandwich Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -27.8881,
+     -56.0575,
+     113.281
+    ]
+   },
+   "id": "us6000m1if"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "54 km WSW of Sado, Japan",
+    "time": 1704310721329,
+    "updated": 1710020346040,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m1i6",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m1i6&format=geojson",
+    "felt": 3,
+    "cdi": 2.7,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 355,
+    "net": "us",
+    "code": "6000m1i6",
+    "ids": ",us6000m1i6,",
+    "sources": ",us,",
+    "types": ",dyfi,moment-tensor,origin,phase-data,",
+    "nst": 135,
+    "dmin": 0.43,
+    "rms": 0.63,
+    "gap": 103,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 4.8 - 54 km WSW of Sado, Japan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.8096,
+     37.7958,
+     5.972
+    ]
+   },
+   "id": "us6000m1i6"
+  }
+ ],
+ "bbox": [
+  -179.8743,
+  -59.4451,
+  4.785,
+  179.8704,
+  76.065,
+  540.187
+ ]
+}

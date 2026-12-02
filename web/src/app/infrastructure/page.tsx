@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage domain="infrastructure" title="Infrastructure" intro="Hospitals (CMS, geocoded), airports (OurAirports) and FEMA-mapped flood hazard, screened against population and vulnerability. Static facility data does not prove current operating status; broadband (FCC) and energy (EIA) overlays need free credentials and are shown as unavailable rather than estimated."
+  keys={["infrastructure_resilience", "quake_infrastructure"]} notes={["Hospital positions are geocoded from CMS addresses (82–94 % matched); unmatched facilities are missing from maps and counts."]} />; }

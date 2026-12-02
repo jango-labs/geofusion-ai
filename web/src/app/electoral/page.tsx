@@ -1,0 +1,3 @@
+import DomainPage from "@/components/DomainPage";
+export default function Page() { return <DomainPage domain="electoral" title="Electoral Geography" intro="Public aggregate geography only: 2020 voting districts (VTDs) with P.L. 94-171 population, 118th-Congress districts and counties. No voter-level data, no individual preference inference. VTDs, precincts, districts and counties are distinguished; no crosswalk is fabricated."
+  keys={["electoral_geography"]} notes={["Historical results require a manual download (Harvard Dataverse guestbook) — until then results show an explicit Unavailable state.", "Virginia redrew its congressional map in 2021: district numbers are not comparable across that boundary."]} />; }

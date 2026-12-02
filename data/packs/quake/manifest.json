@@ -1,0 +1,106 @@
+{
+ "id": "quake",
+ "title": "Earthquake + infrastructure (2014 South Napa M6.0)",
+ "region_bbox": [
+  -123.15,
+  37.55,
+  -121.45,
+  38.95
+ ],
+ "built_at": "2026-10-20T00:58:31.699745+00:00",
+ "notes": "Historical USGS event, aftershock sequence, ShakeMap contours (if available), plus 2020 tract population, SVI, hospitals, airports.",
+ "files": [
+  {
+   "path": "mainshock.geojson",
+   "source_id": "usgs_earthquakes",
+   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc72282711",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "USGS",
+   "retrieved_at": "2026-10-20T00:58:32.915490+00:00",
+   "as_of": "2014-08-24T10:20:44Z",
+   "state": "historical",
+   "record_count": 1,
+   "bytes": 517,
+   "sha256": "012c820225650613852800cef8a7c3c7144ebec4ac86388892f62913393a276b",
+   "note": ""
+  },
+  {
+   "path": "aftershocks.geojson",
+   "source_id": "usgs_earthquakes",
+   "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "USGS",
+   "retrieved_at": "2026-10-20T00:58:34.037381+00:00",
+   "as_of": "2014-08-24..31",
+   "state": "historical",
+   "record_count": 154,
+   "bytes": 93691,
+   "sha256": "823c6c650671d513a42bee695620bfd90c2a83e06a4ad94bf1bdffd11c8a94c0",
+   "note": ""
+  },
+  {
+   "path": "shakemap_mmi.geojson",
+   "source_id": "usgs_shakemap",
+   "source_url": "https://earthquake.usgs.gov/product/shakemap/nc72282711/atlas/1624995941193/download/cont_mmi.json",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "USGS ShakeMap",
+   "retrieved_at": "2026-10-20T00:58:34.504321+00:00",
+   "as_of": "event",
+   "state": "historical",
+   "record_count": 11,
+   "bytes": 23489,
+   "sha256": "77cb385e45450828e90fcc96635515955e4732c3a10e51086bce14e9a9a62023",
+   "note": "modelled intensity contours (ShakeMap), not instrumental observations everywhere"
+  },
+  {
+   "path": "eq_tracts.geojson",
+   "source_id": "census_tigerweb_2020+cdc_svi_2022",
+   "source_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/0/query",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "U.S. Census Bureau (2020 Census); CDC/ATSDR SVI 2022",
+   "retrieved_at": "2026-10-20T00:58:39.165885+00:00",
+   "as_of": "2020-04-01 (counts); SVI ACS 2018-2022",
+   "state": "historical",
+   "record_count": 1484,
+   "bytes": 11374678,
+   "sha256": "829d8699664d7127fba25bcaf51ef86e4da1cf6b4e9d90957f694310850e5b2a",
+   "note": "POP100 = 2020 decennial count; svi_* = ACS 2018-2022 5-year derived (MOE in source file); density uses land area"
+  },
+  {
+   "path": "eq_hospitals.geojson",
+   "source_id": "cms_hospitals",
+   "source_url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+   "license": "CMS open data (public)",
+   "attribution": "CMS Hospital General Information; Census Geocoder",
+   "retrieved_at": "2026-10-20T00:58:45.896671+00:00",
+   "as_of": "CMS provider-data current at retrieval",
+   "state": "historical",
+   "record_count": 56,
+   "bytes": 36697,
+   "sha256": "b9d8f1dc610d7ca89620f1bd2f8f34e80d006ed1c28cded74b065c5d483ec9d5",
+   "note": "377 CMS rows in state(s) ['06']; 336 geocoded; 56 inside region"
+  },
+  {
+   "path": "eq_airports.geojson",
+   "source_id": "ourairports",
+   "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+   "license": "Public Domain",
+   "attribution": "OurAirports",
+   "retrieved_at": "2026-10-20T00:58:46.058851+00:00",
+   "as_of": "current at retrieval",
+   "state": "historical",
+   "record_count": 7,
+   "bytes": 3474,
+   "sha256": "a7e358cb8cd226e6ca335da2a46fd20982c17ec704bafefb3bb2a47fdc3ed607",
+   "note": ""
+  }
+ ],
+ "context": {
+  "tracts": 1484,
+  "svi_joined": 1477,
+  "hospitals": 56,
+  "hospitals_geocode_rate": 0.891,
+  "airports": 7
+ },
+ "shakemap": true
+}

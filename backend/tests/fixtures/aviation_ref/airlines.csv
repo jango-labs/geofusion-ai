@@ -1,0 +1,6 @@
+Code,Name,ICAO,IATA,PositioningFlightPattern,CharterFlightPattern
+AAL,American Airlines,AAL,AA,,
+EDV,Endeavor Air,EDV,9E,,
+SWA,Southwest Airlines,SWA,WN,,
+VTE,Contour Airlines,VTE,LF,,
+XRO,Exxaero,XRO,,,.*

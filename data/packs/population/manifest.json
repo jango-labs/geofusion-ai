@@ -1,0 +1,63 @@
+{
+ "id": "population",
+ "title": "Hampton Roads population, vulnerability and facilities",
+ "region_bbox": [
+  -77.25,
+  36.5,
+  -75.6,
+  37.75
+ ],
+ "built_at": "2026-10-20T01:01:37.566167+00:00",
+ "notes": "2020 decennial tract counts joined to CDC SVI 2022; counties derived from tract FIPS.",
+ "files": [
+  {
+   "path": "hr_tracts.geojson",
+   "source_id": "census_tigerweb_2020+cdc_svi_2022",
+   "source_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Tracts_Blocks/MapServer/0/query",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "U.S. Census Bureau (2020 Census); CDC/ATSDR SVI 2022",
+   "retrieved_at": "2026-10-20T01:01:39.672844+00:00",
+   "as_of": "2020-04-01 (counts); SVI ACS 2018-2022",
+   "state": "historical",
+   "record_count": 544,
+   "bytes": 5147766,
+   "sha256": "656b9ae0ef0255ab33a41429201a2b819bd8168a522973655908cbaa360995fb",
+   "note": "POP100 = 2020 decennial count; svi_* = ACS 2018-2022 5-year derived (MOE in source file); density uses land area"
+  },
+  {
+   "path": "hr_hospitals.geojson",
+   "source_id": "cms_hospitals",
+   "source_url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+   "license": "CMS open data (public)",
+   "attribution": "CMS Hospital General Information; Census Geocoder",
+   "retrieved_at": "2026-10-20T01:02:00.505448+00:00",
+   "as_of": "CMS provider-data current at retrieval",
+   "state": "historical",
+   "record_count": 16,
+   "bytes": 10612,
+   "sha256": "51bcfb6577214cd21ee506fee9a30890c90e945b7e33f7206edd80b8e0621712",
+   "note": "216 CMS rows in state(s) ['37', '51']; 177 geocoded; 16 inside region"
+  },
+  {
+   "path": "hr_airports.geojson",
+   "source_id": "ourairports",
+   "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+   "license": "Public Domain",
+   "attribution": "OurAirports",
+   "retrieved_at": "2026-10-20T01:02:00.665448+00:00",
+   "as_of": "current at retrieval",
+   "state": "historical",
+   "record_count": 6,
+   "bytes": 2991,
+   "sha256": "25fc7f58767c5a849be8cc1c7eadc9c3645c02a3610f6a680f0384017e3b2c95",
+   "note": ""
+  }
+ ],
+ "context": {
+  "tracts": 544,
+  "svi_joined": 531,
+  "hospitals": 16,
+  "hospitals_geocode_rate": 0.819,
+  "airports": 6
+ }
+}

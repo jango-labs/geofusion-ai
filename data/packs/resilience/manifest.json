@@ -1,0 +1,42 @@
+{
+ "id": "resilience",
+ "title": "Infrastructure resilience: flood hazard + declarations",
+ "region_bbox": [
+  -76.5,
+  36.52,
+  -75.85,
+  37.1
+ ],
+ "built_at": "2026-10-20T01:16:52.510113+00:00",
+ "notes": "FEMA NFHL effective flood zones (simplified ~30 m) and OpenFEMA declarations for Virginia since 2015.",
+ "files": [
+  {
+   "path": "nfhl_core.geojson",
+   "source_id": "fema_nfhl",
+   "source_url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query",
+   "license": "FEMA open data (public)",
+   "attribution": "FEMA National Flood Hazard Layer",
+   "retrieved_at": "2026-10-20T01:24:48.011426+00:00",
+   "as_of": "effective maps at retrieval",
+   "state": "historical",
+   "record_count": 9173,
+   "bytes": 7390335,
+   "sha256": "c582b5e97e765fb006ce41c77e8650bcdcf23d59d0ca4bcc98a43b7e08816807",
+   "note": "Geometry simplified (~30 m) for display; unmapped communities have no NFHL polygons."
+  },
+  {
+   "path": "declarations_va.json",
+   "source_id": "openfema_declarations",
+   "source_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+   "license": "US Government work \u2014 public domain",
+   "attribution": "FEMA OpenFEMA",
+   "retrieved_at": "2026-10-20T01:24:48.262448+00:00",
+   "as_of": "2015-01-01..retrieval",
+   "state": "historical",
+   "record_count": 814,
+   "bytes": 309215,
+   "sha256": "0acdfee40f31a4e84c092406d8c9491d0e838792c71fee3d094cdbda74808103",
+   "note": ""
+  }
+ ]
+}

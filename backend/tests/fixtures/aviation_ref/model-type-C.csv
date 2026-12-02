@@ -1,0 +1,7 @@
+ICAO,Manufacturer,Model,Engines,EngineTypeCode,EnginePlacementCode,SpeciesCode,WakeTurbulenceCode,IsActive
+CRJ9,Canadair,CL-600 Challenger 890,2,J,A,L,M,1
+CRJ9,Canadair,CL-600 Regional Jet CRJ-705,2,J,A,L,M,1
+CRJ9,Canadair,CL-600 Regional Jet CRJ-900,2,J,A,L,M,1
+CRJ9,Canadair,Challenger 890,2,J,A,L,M,0
+CRJ9,Canadair,Regional Jet CRJ-705,2,J,A,L,M,0
+CRJ9,Canadair,Regional Jet CRJ-900,2,J,A,L,M,0

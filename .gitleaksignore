@@ -1,0 +1,3 @@
+# Reviewed false positives (field names / empty example values), 2026-12-02
+backend/geofusion/domain_maps.py:generic-api-key:23
+backend/geofusion/domain_maps.py:generic-api-key:36
