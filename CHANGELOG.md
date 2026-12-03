@@ -2,7 +2,7 @@
 
 Versioning follows [Semantic Versioning](https://semver.org/).
 
-## [1.1.0] — Beta, demonstration (first public edition, unreleased)
+## [1.1.0] — Beta, demonstration (first public edition)
 
 ### Included
 - Eight featured scenarios over bundled, licensed data packs; Live Map; Live Aviation with Analyze Flight.
