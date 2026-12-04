@@ -2,6 +2,12 @@
 
 Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+- Status presented as **Public Demonstration Edition** (previously "Beta, demonstration"); the version is unchanged.
+- Declared package versions aligned with release 1.1.0.
+- Dependency updates grouped; repository rulesets protect `main` and release tags.
+
 ## [1.1.0] — Beta, demonstration (first public edition)
 
 ### Included

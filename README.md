@@ -10,6 +10,19 @@
 
 ---
 
+## Maturity
+
+| Aspect | Assessment |
+|---|---|
+| **Operational maturity** | **Demonstration application.** Run on demand for investigations and demonstrations; not a continuously running service. |
+| **Public edition** | **Public Demonstration Edition.** Code plus licensed public data packs (see THIRD_PARTY_NOTICES). |
+| **Public release** | **1.1.0, demonstration release.** A stable product release is not planned for this edition. |
+| **Supported platforms** | macOS 26 on Apple silicon (verified). Linux: backend tests and web build run in CI. Windows: not supported. |
+| **Validation** | 2026-12-04, fresh clone on macOS: detector model verified against its pinned checksum, 138/138 backend tests, web type-check and build. Linux CI on every pull request. |
+| **Known limits** | Live connectors depend on third-party public services and their rate limits; the edition is not hardened for multi-user or internet-facing deployment. |
+
+Operational maturity describes the author's own installation; public release maturity describes this repository.
+
 ## Executive overview
 
 Questions like "which aircraft were flying under active weather warnings?" or "how many residents and hospitals sit inside this flood zone?" need several public datasets, each with its own format, timing and caveats. Answering them usually takes GIS skills, and AI chat tools tend to blur the difference between live data, old data and guesses.
