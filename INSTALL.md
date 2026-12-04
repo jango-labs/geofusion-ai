@@ -41,3 +41,8 @@ Live-provider tests are opt-in: `GEOFUSION_LIVE_TESTS=1`.
 ## Optional free credentials
 
 None are needed for the demonstration. See [CONFIGURATION.md](CONFIGURATION.md) for AISStream (live AIS) and manual election-data import.
+
+## Validated installation
+
+- **Platforms:** macOS 26 on Apple silicon (verified). Linux: backend tests and web build run in CI. Windows: not supported.
+- **Last validated:** 2026-12-04, fresh clone on macOS: detector model verified against its pinned checksum, 138/138 backend tests, web type-check and build. Linux CI on every pull request.
