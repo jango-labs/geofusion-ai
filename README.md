@@ -2,7 +2,7 @@
 
 **A local geospatial data-fusion and investigation workspace: it combines public aviation, maritime, weather, hazard, census and infrastructure data, runs deterministic spatial analysis, and uses a local AI model only to choose an approved analysis and explain the sourced result.**
 
-![Status: Beta](https://img.shields.io/badge/status-beta%20(demonstration)-blue) ![License: MIT](https://img.shields.io/badge/license-MIT%20(code)-green) ![Backend tests: 138 passing](https://img.shields.io/badge/backend%20tests-138%20passing-brightgreen)
+![Public Demonstration Edition](https://img.shields.io/badge/edition-Public%20Demonstration%20Edition-blue) ![Release: v1.1.0](https://img.shields.io/badge/release-v1.1.0-blue) ![License: MIT](https://img.shields.io/badge/license-MIT%20(code)-green) ![Backend tests: 138 passing](https://img.shields.io/badge/backend%20tests-138%20passing-brightgreen)
 
 ![GeoFusion AI — Discovery](docs/screenshots/geofusion-discovery.png)
 
